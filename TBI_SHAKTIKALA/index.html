@@ -1,0 +1,282 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShaktiKala - Women Empowerment</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f5ff;
+}
+
+nav{
+    background:#6a0dad;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(to right,#6a0dad,#d63384);
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:white;
+    color:#6a0dad;
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#6a0dad;
+    margin-bottom:30px;
+}
+
+.about{
+    text-align:center;
+    line-height:1.8;
+}
+
+.products{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card button{
+    background:#6a0dad;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.business{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+input,textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.submit-btn{
+    background:#6a0dad;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    cursor:pointer;
+}
+
+footer{
+    background:#6a0dad;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>ShaktiKala</h1>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Businesses</a></li>
+        <li><a href="#">Work</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Empowering Women Through Creativity</h1>
+    <p>Showcase • Sell • Earn • Grow</p>
+
+    <button class="btn" onclick="joinCommunity()">
+        Join ShaktiKala
+    </button>
+</section>
+
+<section>
+    <h2>About Us</h2>
+
+    <div class="about">
+        ShaktiKala is a women empowerment platform where women can
+        showcase their talents, sell handmade products, find work
+        opportunities and grow their businesses.
+    </div>
+</section>
+
+<section>
+    <h2>Featured Products</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180" alt="">
+            <div class="card-content">
+                <h3>Crochet Bouquet</h3>
+                <p>₹899</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180" alt="">
+            <div class="card-content">
+                <h3>Handmade Bag</h3>
+                <p>₹699</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180" alt="">
+            <div class="card-content">
+                <h3>Home Decor</h3>
+                <p>₹499</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Women-Owned Businesses</h2>
+
+    <div class="business">
+        <h3>Anita Crochet Studio</h3>
+        <p>Handmade crochet gifts and bouquets.</p>
+    </div>
+
+    <div class="business">
+        <h3>Pooja Creations</h3>
+        <p>Traditional handmade home decor products.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Earn With ShaktiKala</h2>
+
+    <form onsubmit="submitForm(event)">
+        <div class="form-group">
+            <input type="text" placeholder="Full Name" required>
+        </div>
+
+        <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" required>
+        </div>
+
+        <div class="form-group">
+            <input type="text" placeholder="Skills">
+        </div>
+
+        <div class="form-group">
+            <textarea rows="4" placeholder="Tell us about your experience"></textarea>
+        </div>
+
+        <button class="submit-btn">
+            Apply Now
+        </button>
+    </form>
+</section>
+
+<footer>
+    <h3>ShaktiKala</h3>
+    <p>Empowering Women Through Skills & Entrepreneurship</p>
+    <br>
+    <p>© 2026 ShaktiKala. All Rights Reserved.</p>
+</footer>
+
+<script>
+function joinCommunity(){
+    alert("Welcome to ShaktiKala!");
+}
+
+function submitForm(event){
+    event.preventDefault();
+    alert("Application Submitted Successfully!");
+}
+</script>
+
+</body>
+</html>
+```
